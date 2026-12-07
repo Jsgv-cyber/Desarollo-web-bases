@@ -1,35 +1,129 @@
-/* 1. Este es el selector clave que faltaba: apunta al <ul> */
+body {
+  background-color: rgb(26, 25, 25);
+  color: white;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0 40px;
+}
+
+/* NAV */
+.Code_consult {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 20px;
+  padding: 20px 0;
+}
+
+.navegador {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.navegador a {
+  color: white;
+  text-decoration: none;
+}
+
+.navegador a:hover {
+  color: #4da3ff;
+}
+
+/* FOTO + BOTÓN */
+.contenedor-foto {
+  position: relative;
+  display: block;
+  width: fit-content;
+  margin-left: auto;
+}
+
+.contenedor-foto img {
+  width: 500px;
+  border-radius: 12px;
+  display: block;
+}
+
+.contenedor-foto button {
+  position: absolute;
+  bottom: 16px;
+  left: 16px;
+  padding: 10px 22px;
+  border: none;
+  border-radius: 999px;
+  background: #4da3ff;
+  color: #111;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.contenedor-foto button:hover {
+  background: white;
+}
+
+/* TÍTULO */
+h1 {
+  font-size: 48px;
+  line-height: 1.2;
+  margin: 0 0 20px 0;
+}
+
+.resaltado {
+  color: #4da3ff;
+}
+
+.hero-texto p {
+  font-size: 18px;
+  line-height: 1.6;
+  color: #cfcfcf;
+}
+
+.texto-centrado {
+  text-align: center;
+  margin-top: 60px;
+  font-size: 18px;
+  color: #cfcfcf;
+}
+
 .galeria-conectada ul {
-  display: flex;              /* Pone los <li> en fila horizontal */
-  align-items: center;        /* Centra las imágenes y las líneas verticalmente */
-  justify-content: center;    /* Centra toda la fila en la pantalla */
-  gap: 20px;                  /* Espacio alrededor de las líneas */
-  list-style: none;           /* Quita los puntos negros de la lista */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  list-style: none;
   padding: 0;
   margin: 0;
   flex-wrap: wrap;
 }
 
-/* 2. Alinea cada imagen con sus 2 líneas */
 .galeria-conectada li {
   display: flex;
   align-items: center;
   gap: 20px;
 }
 
-/* 3. Controla el tamaño de tus logos */
-.galeria-conectada img {
-  width: 100px;               /* Ajusta el ancho que quieras */
-  height: 100px;              /* Ajusta el alto que quieras */
-  object-fit: contain;        /* Evita que los logos se deformen */
-}
-
-/* 4. Dibuja las 2 líneas horizontales entre imagen e imagen */
 .galeria-conectada li:not(:last-child)::after {
   content: "";
   display: block;
-  width: 60px;                       /* Largo de las líneas */
-  height: 8px;                       /* Separación entre la línea de arriba y abajo */
-  border-top: 2px solid white;       /* Primera línea horizontal */
-  border-bottom: 2px solid white;    /* Segunda línea horizontal */
+  width: 60px;
+  height: 8px;
+  border-top: 2px solid white;
+  border-bottom: 2px solid white;
+}
+
+.galeria-conectada img {
+  width: 140px;
+  height: 100px;
+  object-fit: contain;
+  background: white;
+  border-radius: 8px;
+  padding: 8px;
+  box-sizing: border-box;
+}
+
+.galeria-conectada {
+  margin-top: 30px;
+  padding-bottom: 60px;
 }
