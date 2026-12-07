@@ -1,0 +1,35 @@
+/* 1. Este es el selector clave que faltaba: apunta al <ul> */
+.galeria-conectada ul {
+  display: flex;              /* Pone los <li> en fila horizontal */
+  align-items: center;        /* Centra las imágenes y las líneas verticalmente */
+  justify-content: center;    /* Centra toda la fila en la pantalla */
+  gap: 20px;                  /* Espacio alrededor de las líneas */
+  list-style: none;           /* Quita los puntos negros de la lista */
+  padding: 0;
+  margin: 0;
+  flex-wrap: wrap;
+}
+
+/* 2. Alinea cada imagen con sus 2 líneas */
+.galeria-conectada li {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+/* 3. Controla el tamaño de tus logos */
+.galeria-conectada img {
+  width: 100px;               /* Ajusta el ancho que quieras */
+  height: 100px;              /* Ajusta el alto que quieras */
+  object-fit: contain;        /* Evita que los logos se deformen */
+}
+
+/* 4. Dibuja las 2 líneas horizontales entre imagen e imagen */
+.galeria-conectada li:not(:last-child)::after {
+  content: "";
+  display: block;
+  width: 60px;                       /* Largo de las líneas */
+  height: 8px;                       /* Separación entre la línea de arriba y abajo */
+  border-top: 2px solid white;       /* Primera línea horizontal */
+  border-bottom: 2px solid white;    /* Segunda línea horizontal */
+}
