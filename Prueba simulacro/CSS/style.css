@@ -1,3 +1,4 @@
+/* ========== BASE ========== */
 body {
   background-color: rgb(26, 25, 25);
   color: white;
@@ -6,7 +7,7 @@ body {
   padding: 0 40px;
 }
 
-/* NAV */
+/* ========== NAV ========== */
 .Code_consult {
   display: flex;
   justify-content: space-between;
@@ -32,7 +33,24 @@ body {
   color: #4da3ff;
 }
 
-/* FOTO + BOTÓN */
+/* ========== TEXTO PRINCIPAL ========== */
+h1 {
+  font-size: 48px;
+  line-height: 1.2;
+  margin: 0 0 20px 0;
+}
+
+.resaltado {
+  color: #4da3ff;
+}
+
+.hero-texto p {
+  font-size: 18px;
+  line-height: 1.6;
+  color: #cfcfcf;
+}
+
+/* ========== FOTO + BOTON ========== */
 .contenedor-foto {
   position: relative;
   display: block;
@@ -63,28 +81,18 @@ body {
   background: white;
 }
 
-/* TÍTULO */
-h1 {
-  font-size: 48px;
-  line-height: 1.2;
-  margin: 0 0 20px 0;
-}
-
-.resaltado {
-  color: #4da3ff;
-}
-
-.hero-texto p {
-  font-size: 18px;
-  line-height: 1.6;
-  color: #cfcfcf;
-}
-
+/* ========== TEXTO "TRUSTED BY" ========== */
 .texto-centrado {
   text-align: center;
   margin-top: 60px;
   font-size: 18px;
   color: #cfcfcf;
+}
+
+/* ========== GALERIA CONECTADA ========== */
+.galeria-conectada {
+  margin-top: 30px;
+  padding-bottom: 60px;
 }
 
 .galeria-conectada ul {
@@ -104,15 +112,6 @@ h1 {
   gap: 20px;
 }
 
-.galeria-conectada li:not(:last-child)::after {
-  content: "";
-  display: block;
-  width: 60px;
-  height: 8px;
-  border-top: 2px solid white;
-  border-bottom: 2px solid white;
-}
-
 .galeria-conectada img {
   width: 140px;
   height: 100px;
@@ -123,7 +122,11 @@ h1 {
   box-sizing: border-box;
 }
 
-.galeria-conectada {
-  margin-top: 30px;
-  padding-bottom: 60px;
+.galeria-conectada li:not(:last-child)::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 8px;
+  border-top: 2px solid white;
+  border-bottom: 2px solid white;
 }
